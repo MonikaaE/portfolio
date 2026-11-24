@@ -465,41 +465,86 @@ img, svg {
 .hero-avatar-container {
     pointer-events: none;
     position: absolute;
-    right: 0;
-    bottom: 0;
-    top: 6rem;
-    width: 55%;
+    inset: 0 0 0 auto;
+    width: min(58%, 720px);
+    z-index: 1;
     display: flex;
-    align-items: flex-end;
+    align-items: stretch;
     justify-content: flex-end;
 }
 
 .avatar-float-wrapper {
     position: relative;
     width: 100%;
-    max-width: 520px;
+    height: 100%;
     display: flex;
     align-items: flex-end;
     justify-content: flex-end;
+    /* Soft dissolve into the page background on the left + bottom */
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, #000 22%, #000 100%),
+        linear-gradient(to top, transparent 0%, #000 16%, #000 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to right, transparent 0%, #000 22%, #000 100%),
+        linear-gradient(to top, transparent 0%, #000 16%, #000 100%);
+    mask-composite: intersect;
 }
 
 .avatar-glow-shadow {
     position: absolute;
-    left: 2rem;
-    right: 2rem;
-    bottom: 0;
-    height: 14rem;
+    left: 20%;
+    right: 8%;
+    bottom: 8%;
+    height: 18rem;
     border-radius: 50%;
-    background-color: rgba(168, 85, 247, 0.4);
-    filter: blur(64px);
-    z-index: -1;
+    background-color: rgba(168, 85, 247, 0.28);
+    filter: blur(80px);
+    z-index: 0;
+    pointer-events: none;
 }
 
 .avatar-img {
-    height: clamp(50vh, 75vh, 85vh);
-    width: auto;
-    object-fit: contain;
-    filter: drop-shadow(0 0 60px var(--primary-glow));
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: 62% 18%;
+    filter: saturate(0.92) contrast(1.05) brightness(0.88);
+    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Color-match the photo into the navy site background */
+.avatar-blend-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background:
+        linear-gradient(
+            90deg,
+            var(--bg-color) 0%,
+            color-mix(in oklch, var(--bg-color) 78%, transparent) 18%,
+            transparent 48%
+        ),
+        linear-gradient(
+            0deg,
+            var(--bg-color) 0%,
+            color-mix(in oklch, var(--bg-color) 70%, transparent) 14%,
+            transparent 42%
+        ),
+        linear-gradient(
+            180deg,
+            color-mix(in oklch, var(--bg-color) 55%, transparent) 0%,
+            transparent 22%
+        ),
+        linear-gradient(
+            135deg,
+            transparent 40%,
+            color-mix(in oklch, var(--bg-color) 35%, transparent) 100%
+        );
 }
 
 .hero-scroll-indicator {
@@ -1232,7 +1277,7 @@ img, svg {
     }
     
     .hero-avatar-container {
-        width: 50%;
+        width: min(52%, 560px);
     }
     
     .about-section, .services-section, .journey-section, .projects-section, .contact-section {

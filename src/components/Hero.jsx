@@ -91,8 +91,8 @@ export default function Hero({ scrollToSection }) {
         onMouseLeave={handleAvatarMouseLeave}
         data-cursor-text="MONIKA 👋"
       >
-        <div className="avatar-float-wrapper animate-floaty">
-          <div className="avatar-glow-shadow"></div>
+        <div className="avatar-float-wrapper">
+          <div className="avatar-glow-shadow" aria-hidden="true"></div>
           <img
             src="/avatar.jpeg"
             alt="Monika's avatar"
@@ -100,6 +100,7 @@ export default function Hero({ scrollToSection }) {
             width="1024"
             height="1280"
           />
+          <div className="avatar-blend-overlay" aria-hidden="true"></div>
         </div>
       </div>
 
