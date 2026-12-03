@@ -6,12 +6,12 @@ export default function Projects() {
   const projectsData = [
     {
       num: '01',
-      title: 'AutoApply Engine',
-      category: 'AI',
-      tag: 'Full Stack • AI Autopilot',
-      desc: 'AutoApply Engine is an autonomous full-stack AI platform built with React, Express, TypeScript, Playwright, and Claude 3.5. It monitors live job postings, evaluates candidate ATS match scores (0–100), programmatically generates job-tailored PDF resumes, and automates job application submissions on autopilot.',
-      tech: 'React, TypeScript, Node.js, Express, Claude 3.5, Playwright, Nodemailer',
-      link: 'https://autojob-apply-gamma.vercel.app/',
+      title: 'QRKit — Dynamic QR Codes',
+      category: 'PRODUCT',
+      tag: 'Product • Editable QR Codes',
+      desc: 'A QR product for printing a code once and changing where it points later. Visitors can generate styled codes for links, Wi-Fi, WhatsApp, contact cards, and more, then download SVG or PNG. Signed-in codes stay editable, with scan counts that never store IP addresses.',
+      tech: 'Next.js, React, Tailwind CSS',
+      link: 'https://qrcode-opal-zeta.vercel.app/',
       isLive: true,
       featured: true,
     },
@@ -61,6 +61,18 @@ export default function Projects() {
     },
     {
       num: '06',
+      title: 'AutoApply Engine',
+      category: 'AI',
+      tag: 'Full Stack • AI Autopilot',
+      desc: 'AutoApply Engine is an autonomous full-stack AI platform built with React, Express, TypeScript, Playwright, and Claude 3.5. It monitors live job postings, evaluates candidate ATS match scores (0–100), programmatically generates job-tailored PDF resumes, and automates job application submissions on autopilot.',
+      tech: 'React, TypeScript, Node.js, Express, Claude 3.5, Playwright, Nodemailer',
+      link: 'https://autojob-apply-gamma.vercel.app/',
+      isLive: true,
+      featured: true,
+    
+    },
+    {
+      num: '07',
       title: 'Dynamic Showcase Platform',
       category: 'ENTERPRISE',
       tag: 'Full Stack • AI / RAG',
@@ -71,7 +83,7 @@ export default function Projects() {
       featured: false,
     },
     {
-      num: '07',
+      num: '08',
       title: 'Automation Workflow Suite',
       category: 'ENTERPRISE',
       tag: 'Full Stack • Enterprise Automation',
@@ -88,6 +100,7 @@ export default function Projects() {
     { id: 'AI', label: 'AI & Machine Learning' },
     { id: 'AUTOMATION', label: 'Email & Automation' },
     { id: 'ENTERPRISE', label: 'Enterprise Systems' },
+    { id: 'PRODUCT', label: 'Products' },
   ];
 
   const filteredProjects =
