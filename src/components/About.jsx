@@ -80,7 +80,7 @@ export default function About() {
 
         <div className="about-body-column">
           <p>
-            I'm Monika Elango — a Full Stack Developer based in Chennai, currently building scalable production modules at Builder Pluss. I studied Computer Science (Honors) at Anna University, graduating with a CGPA of 8.69 and ranking 4th in my department.
+            I'm Monika Elango — a Full Stack Developer based in Dubai, currently building scalable production modules at Builder Pluss. I studied Computer Science (Honors) at Anna University, graduating with a CGPA of 8.69 and ranking 4th in my department.
           </p>
           <p>
             I love the whole loop of shipping software: designing REST APIs in Node.js, wiring them into React interfaces with Material UI or Tailwind, and modeling the data in MongoDB or MySQL. My internships taught me how to translate business requirements into technical solutions that measurably move numbers — reducing manual work by 60% and lifting workflow efficiency by 50%.
